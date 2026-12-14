@@ -1,6 +1,6 @@
 {
   "name": "dsh-openrouter-voice",
-  "version": "0.2.0",
+  "version": "0.2.1",
   "private": true,
   "description": "Self-contained OpenRouter voice transcription for DeepSeek Harness: its own microphone control, its own host transport, its own OpenRouter model picker",
   "type": "module",
@@ -34,9 +34,9 @@
   },
   "peerDependencies": {
     "@deepseek-ai/cordis": "^4.0.0",
-    "@deepseek-ai/dsh-client-connection": "^0.1.7-rc.2 || ^0.2.0-rc.1",
-    "@deepseek-ai/dsh-client-ui-primitives": "^0.1.7-rc.2 || ^0.2.0-rc.1",
-    "@deepseek-ai/dsh-client-ui-slots": "^0.1.7-rc.2 || ^0.2.0-rc.1"
+    "@deepseek-ai/dsh-client-connection": "^0.1.7-rc.2 || ^0.2.0-rc.1 || ^0.3.0-rc.1",
+    "@deepseek-ai/dsh-client-ui-primitives": "^0.1.7-rc.2 || ^0.2.0-rc.1 || ^0.3.0-rc.1",
+    "@deepseek-ai/dsh-client-ui-slots": "^0.1.7-rc.2 || ^0.2.0-rc.1 || ^0.3.0-rc.1"
   },
   "devDependencies": {
     "@deepseek-ai/cordis": "4.0.4",

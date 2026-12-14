@@ -141,7 +141,7 @@ async function call(handler, endpoint, payload, { credentials, fetchImpl } = {})
 
 {
   const state = JSON.parse(readFileSync(join(home, 'openrouter-voice.json'), 'utf8'))
-  assert.equal(state.hostVersion, '0.2.0', 'activation records the host version')
+  assert.equal(state.hostVersion, '0.2.1', 'activation records the host version')
   for (const stage of ['imported', 'applied', 'injected', 'registered']) {
     assert.equal(typeof state[stage], 'string', `the ${stage} stage is recorded`)
   }
