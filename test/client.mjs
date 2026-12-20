@@ -449,7 +449,13 @@ async function suite() {
   const trigger = view.container.querySelector('button')
   assert.ok(trigger, 'the collapsed microphone trigger renders')
   assert.equal(trigger.getAttribute('aria-label'), 'start', 'the trigger carries the stock accessible name')
-  assert.equal(trigger.querySelector('svg') !== null, true, 'the trigger uses the stock microphone icon')
+  const microphone = trigger.querySelector('svg')
+  assert.ok(microphone, 'the trigger uses the stock microphone icon')
+  assert.equal(microphone.getAttribute('height'), '20')
+  assert.equal(window.getComputedStyle(microphone).flexShrink, '0', 'the microphone cannot shrink in the toolbar')
+  const triggerStyle = window.getComputedStyle(trigger)
+  assert.equal(parseFloat(triggerStyle.paddingLeft), 0)
+  assert.equal(parseFloat(triggerStyle.paddingRight), 0)
   assert.equal(view.container.querySelector('[data-voice-activity]'), null, 'nothing expands before a recording')
 
   // --- record and stop: insert without submitting ---------------------------
